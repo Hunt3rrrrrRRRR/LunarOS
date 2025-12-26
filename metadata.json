@@ -1,0 +1,8 @@
+{
+  "name": "Lunar",
+  "description": "A sophisticated Windows 11-style desktop environment featuring deep Android integration, including phone mirroring, cross-device notifications, and a built-in Gemini AI assistant.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
